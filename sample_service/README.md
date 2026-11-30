@@ -50,7 +50,7 @@ This is a local development server, not production Internet hosting. There is no
 
 ## Provenance and validation
 
-Fixture JSON objects are preserved from `examples/` of `RD24001_Integrated_Design_Package_v2.zip`; only whitespace is compacted. `fixture_checksums.json` hashes the published bytes. Embedded evidence hashes and IDs remain illustrative, not independently verified audit evidence.
+BT fixture JSON objects are preserved from `examples/` of `RD24001_Integrated_Design_Package_v2.zip`; only whitespace is compacted. S1-S4 report fixtures extend those examples with a shared `voyage.voyageNumberId` (`V-DEMO-001`) to demonstrate report-to-voyage linkage. `fixture_checksums.json` hashes the published bytes. Embedded evidence hashes and IDs remain illustrative, not independently verified audit evidence.
 
 66 local HTTP unit tests passed. They cover fixture reads, business paths, filters, pagination, HEAD, OPTIONS, ETag, invalid queries, unknown records and write rejection. This is not GitHub-hosted runtime validation, a load test or an accredited test report. Original design validation separately passed 53 static cases. The original 37 design operations are NOT all implemented: creation, submission, validation and economy endpoints are outside this read-only sample service.
 
