@@ -1,0 +1,39 @@
+{
+  "reportHeader": {
+    "id": {"content": "VGM-2026-0001"},
+    "typeCode": {"content": "VGM", "listId": "RD24001-MANDATORY-REPORT-TYPE"},
+    "issueDateTime": "2026-12-01T09:40:00+09:00",
+    "schemaVersionId": {"content": "1.0.0"},
+    "imoCompendiumVersionId": {"content": "FAL.5/Circ.56"},
+    "senderId": {"content": "DEMO-VGM-PARTY"},
+    "receiverId": {"content": "DEMO-MSW"}
+  },
+  "ship": {
+    "imoShipNumberId": {"content": "1234567", "schemeId": "IMO"},
+    "shipName": {"content": "RD24001 TEST VESSEL"},
+    "callSignId": {"content": "D7DEMO"}
+  },
+  "voyage": {"voyageNumberId": {"content": "V-DEMO-001"}},
+  "verifiedGrossMassReport": {
+    "transportEquipmentId": {"content": "KLTU1234567", "schemeId": "ISO-6346"},
+    "equipmentTypeAndSizeCode": {"content": "42G1", "listId": "ISO-6346"},
+    "bookingReferenceId": {"content": "BOOKING-DEMO-001"},
+    "transportContractId": {"content": "CONTRACT-DEMO-001"},
+    "sealId": {"content": "SEAL-DEMO-001"},
+    "portOfLoadingCode": {"content": "JPTYO", "listId": "UN-LOCODE"},
+    "portOfDischargeCode": {"content": "KRPUS", "listId": "UN-LOCODE"},
+    "grossMassVerificationId": {"content": "VGM-CERT-DEMO-001"},
+    "grossMassVerifiedDateTime": "2026-11-30T15:00:00+09:00",
+    "measuringMethodCode": {"content": "1", "listId": "IMO-VGM-METHOD"},
+    "verifiedGrossMassMeasure": {"content": "22500.000", "unitCode": "KGM"},
+    "documentIssueDateTime": "2026-11-30T16:00:00+09:00",
+    "verifyingParty": {
+      "id": {"content": "VGM-PARTY-001"},
+      "name": {"content": "RD24001 DEMO WEIGHING"},
+      "countryCode": {"content": "KR", "listId": "ISO-3166-1-alpha-2"},
+      "verifyingPersonFamilyName": {"content": "CHOI"},
+      "verifyingPersonGivenName": {"content": "DEMO"},
+      "email": {"content": "vgm@example.test"}
+    }
+  }
+}
