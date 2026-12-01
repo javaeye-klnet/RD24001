@@ -1,0 +1,70 @@
+{
+  "reportHeader": {
+    "id": {"content": "BWR-2026-0001"},
+    "typeCode": {"content": "BWR", "listId": "RD24001-MANDATORY-REPORT-TYPE"},
+    "issueDateTime": "2026-12-01T09:35:00+09:00",
+    "schemaVersionId": {"content": "1.0.0"},
+    "imoCompendiumVersionId": {"content": "FAL.5/Circ.56"},
+    "senderId": {"content": "DEMO-SHIP-AGENT"},
+    "receiverId": {"content": "DEMO-MSW"}
+  },
+  "ship": {
+    "imoShipNumberId": {"content": "1234567", "schemeId": "IMO"},
+    "shipName": {"content": "RD24001 TEST VESSEL"},
+    "callSignId": {"content": "D7DEMO"},
+    "flagStateCode": {"content": "KR", "listId": "ISO-3166-1-alpha-2"},
+    "grossTonnageNumeric": {"content": 24500.0}
+  },
+  "voyage": {"voyageNumberId": {"content": "V-DEMO-001"}},
+  "portCall": {
+    "portOfArrivalCode": {"content": "KRPUS", "listId": "UN-LOCODE"},
+    "estimatedArrivalDateTime": "2026-12-01T14:00:00+09:00",
+    "lastPortOfCallCode": {"content": "JPTYO", "listId": "UN-LOCODE"},
+    "nextPortOfCallCode": {"content": "CNSHA", "listId": "UN-LOCODE"}
+  },
+  "ballastWaterReport": {
+    "totalBallastWaterOnboardMeasure": {"content": "2500.000", "unitCode": "MTQ"},
+    "totalBallastWaterCapacityMeasure": {"content": "5000.000", "unitCode": "MTQ"},
+    "totalBallastTankQuantity": {"content": 10},
+    "tankInBallastQuantity": {"content": 4},
+    "approvedManagementPlanOnboardIndicator": true,
+    "managementPlanImplementedIndicator": true,
+    "recordBookOnboardIndicator": true,
+    "principalManagementMethodCode": {"content": "D2", "listId": "IMO-BWM-METHOD"},
+    "managementSystem": {
+      "manufacturerName": {"content": "DEMO BWM MAKER"},
+      "modelName": {"content": "D2-TEST-100"},
+      "operationalIndicator": true
+    },
+    "dischargeSummary": {
+      "totalTankAndHoldToBeDischargedQuantity": {"content": 2},
+      "d1ManagedQuantity": {"content": 0},
+      "d2ManagedQuantity": {"content": 2},
+      "notManagedQuantity": {"content": 0}
+    },
+    "ballastTanks": [
+      {
+        "id": {"content": "DB-01"},
+        "typeCode": {"content": "DB", "listId": "IMO-BALLAST-TANK-TYPE"},
+        "capacityMeasure": {"content": "1000.000", "unitCode": "MTQ"},
+        "currentVolumeMeasure": {"content": "800.000", "unitCode": "MTQ"},
+        "uptake": {
+          "dateTime": "2026-11-28T08:00:00+09:00",
+          "portCode": {"content": "JPTYO", "listId": "UN-LOCODE"}
+        },
+        "management": {
+          "methodCode": {"content": "D2", "listId": "IMO-BWM-METHOD"},
+          "dateTime": "2026-11-28T10:00:00+09:00",
+          "exchangedVolumeMeasure": {"content": "800.000", "unitCode": "MTQ"},
+          "exchangePercentageNumeric": {"content": 100.0},
+          "minimumWaterDepthMeasure": {"content": "200.000", "unitCode": "MTR"}
+        },
+        "discharge": {
+          "dateTime": "2026-12-01T16:00:00+09:00",
+          "portCode": {"content": "KRPUS", "listId": "UN-LOCODE"},
+          "volumeMeasure": {"content": "800.000", "unitCode": "MTQ"}
+        }
+      }
+    ]
+  }
+}
