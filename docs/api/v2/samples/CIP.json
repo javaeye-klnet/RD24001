@@ -1,0 +1,55 @@
+{
+  "reportHeader": {
+    "id": {"content": "CIP-2026-0001"},
+    "typeCode": {"content": "CIP", "listId": "RD24001-MANDATORY-REPORT-TYPE"},
+    "issueDateTime": "2026-12-01T09:45:00+09:00",
+    "schemaVersionId": {"content": "1.0.0"},
+    "imoCompendiumVersionId": {"content": "FAL.5/Circ.56"},
+    "senderId": {"content": "DEMO-INSPECTION-AGENCY"},
+    "receiverId": {"content": "DEMO-MSW"}
+  },
+  "ship": {
+    "imoShipNumberId": {"content": "1234567", "schemeId": "IMO"},
+    "shipName": {"content": "RD24001 TEST VESSEL"},
+    "callSignId": {"content": "D7DEMO"}
+  },
+  "voyage": {"voyageNumberId": {"content": "V-DEMO-001"}},
+  "portCall": {
+    "portOfLoadingCode": {"content": "JPTYO", "listId": "UN-LOCODE"},
+    "portOfDischargeCode": {"content": "KRPUS", "listId": "UN-LOCODE"},
+    "estimatedArrivalDateTime": "2026-12-01T14:00:00+09:00",
+    "estimatedDepartureDateTime": "2026-12-02T10:00:00+09:00"
+  },
+  "containerInspectionProgramme": {
+    "inspectionResultsIssueDateTime": "2026-11-30T18:00:00+09:00",
+    "inspectionMethodCode": {"content": "1", "listId": "IMO-CIP-INSPECTION-METHOD"},
+    "inspectionSystemName": {"content": "RD24001-CIP"},
+    "responsibleAgencyCode": {"content": "54", "listId": "UN-EDIFACT-3055"},
+    "applicant": {
+      "name": {"content": "RD24001 DEMO TERMINAL"},
+      "contactName": {"content": "HAN DEMO"},
+      "email": {"content": "cip@example.test"}
+    },
+    "containers": [
+      {
+        "transportEquipmentId": {"content": "KLTU1234567", "schemeId": "ISO-6346"},
+        "sealId": {"content": "SEAL-DEMO-001"},
+        "sealConditionCode": {"content": "1", "listId": "UN-EDIFACT-4517"},
+        "dangerousGoodsCarriedIndicator": true,
+        "undeclaredDangerousGoodsPackageQuantity": {"content": 0},
+        "misdeclaredDangerousGoodsPackageQuantity": {"content": 0},
+        "deficiencyFoundIndicator": false,
+        "deficiencyTypeCode": {"content": "NONE000", "listId": "IMO-CIP-DEFICIENCY-TYPE"},
+        "dangerousGoodsIdentifiedByUndgIndicator": true,
+        "detectionResult": {"content": "DECLARATION AND CONTAINER MARKING CONSISTENT"},
+        "handlingRemarks": {"content": "NO CORRECTIVE ACTION REQUIRED"},
+        "dangerousGoods": {
+          "undgNumberCode": {"content": "1203", "listId": "UNDG"},
+          "hazardClassCode": {"content": "3", "listId": "IMO-IMDG-CLASS"},
+          "packageQuantity": {"content": 10},
+          "massMeasure": {"content": "1800.000", "unitCode": "KGM"}
+        }
+      }
+    ]
+  }
+}
