@@ -1,0 +1,181 @@
+{
+  "reportHeader": {
+    "id": {"content": "DEOVAD-2026-0001"},
+    "typeCode": {"content": "DEOVAD", "listId": "RD24001-MANDATORY-REPORT-TYPE"},
+    "issueDateTime": "2026-12-01T09:30:00+09:00",
+    "schemaVersionId": {"content": "1.0.0"},
+    "imoCompendiumVersionId": {"content": "FAL.5/Circ.56"},
+    "senderId": {"content": "DEMO-SHIP-AGENT"},
+    "receiverId": {"content": "DEMO-MSW"}
+  },
+  "ship": {
+    "imoShipNumberId": {"content": "1234567", "schemeId": "IMO"},
+    "shipName": {"content": "RD24001 TEST VESSEL"},
+    "callSignId": {"content": "D7DEMO"},
+    "flagStateCode": {"content": "KR", "listId": "ISO-3166-1-alpha-2"},
+    "grossTonnageNumeric": {"content": 24500.0},
+    "netTonnageNumeric": {"content": 13200.0},
+    "shipTypeCode": {"content": "70", "listId": "UN-REC-28"},
+    "registryPortCode": {"content": "KRPUS", "listId": "UN-LOCODE"}
+  },
+  "voyage": {
+    "voyageNumberId": {"content": "V-DEMO-001"}
+  },
+  "portCall": {
+    "shipStayReferenceId": {"content": "PORTCALL-DEMO-001"},
+    "arrivalDepartureCode": {"content": "A", "listId": "IMO-ARRIVAL-DEPARTURE"},
+    "portOfArrivalCode": {"content": "KRPUS", "listId": "UN-LOCODE"},
+    "portOfDepartureCode": {"content": "JPTYO", "listId": "UN-LOCODE"},
+    "estimatedArrivalDateTime": "2026-12-01T14:00:00+09:00",
+    "estimatedDepartureDateTime": "2026-12-02T10:00:00+09:00",
+    "lastPortOfCallCode": {"content": "JPTYO", "listId": "UN-LOCODE"},
+    "nextPortOfCallCode": {"content": "CNSHA", "listId": "UN-LOCODE"}
+  },
+  "agent": {
+    "id": {"content": "AGENT-001"},
+    "name": {"content": "RD24001 DEMO AGENT"},
+    "contactFamilyName": {"content": "KIM"},
+    "contactGivenName": {"content": "DEMO"},
+    "email": {"content": "agent@example.test"},
+    "countryCode": {"content": "KR", "listId": "ISO-3166-1-alpha-2"}
+  },
+  "authentication": {
+    "authenticationDateTime": "2026-12-01T09:30:00+09:00",
+    "authenticatorFamilyName": {"content": "KIM"},
+    "authenticatorGivenName": {"content": "MASTER"},
+    "authenticatorPartyId": {"content": "MASTER-001"},
+    "authenticatorRoleCode": {"content": "MA", "listId": "UN-EDIFACT-3035"}
+  },
+  "declarations": {
+    "generalDeclaration": {
+      "cargoBriefDescription": {"content": "CONTAINERIZED GENERAL CARGO"},
+      "crewQuantity": {"content": 20},
+      "passengerQuantity": {"content": 2},
+      "masterFamilyName": {"content": "KIM"},
+      "masterGivenName": {"content": "MASTER"},
+      "remarks": {"content": "Synthetic integrated declaration for interoperability validation."}
+    },
+    "cargoDeclaration": {
+      "cargoItems": [
+        {
+          "transportEquipmentId": {"content": "KLTU1234567", "schemeId": "ISO-6346"},
+          "descriptionOfGoods": {"content": "MACHINERY PARTS"},
+          "grossWeightMeasure": {"content": "20000.000", "unitCode": "KGM"},
+          "hsCode": {"content": "840999", "listId": "HS"},
+          "marksAndNumbers": {"content": "RD24001-CARGO-001"},
+          "packageQuantity": {"content": 20},
+          "packageTypeCode": {"content": "BX", "listId": "UN-EDIFACT-7065"},
+          "portOfLoadingCode": {"content": "JPTYO", "listId": "UN-LOCODE"},
+          "portOfDischargeCode": {"content": "KRPUS", "listId": "UN-LOCODE"}
+        }
+      ]
+    },
+    "shipsStoresDeclaration": {
+      "personsOnboardQuantity": {"content": 22},
+      "storeItems": [
+        {
+          "sequenceNumeric": {"content": 1},
+          "articleName": {"content": "LUBRICATING OIL"},
+          "articleCode": {"content": "LUBOIL", "listId": "RD24001-SHIP-STORES"},
+          "onboardQuantityMeasure": {"content": "500.000", "unitCode": "LTR"},
+          "locationOnboardDescription": {"content": "ENGINE STORE"}
+        }
+      ]
+    },
+    "crewEffectsDeclaration": {
+      "crewEffects": [
+        {
+          "sequenceNumeric": {"content": 1},
+          "crewmemberFamilyName": {"content": "LEE"},
+          "crewmemberGivenName": {"content": "DEMO"},
+          "rankOrRatingCode": {"content": "OICNW", "listId": "IMO-CREW-RANK"},
+          "description": {"content": "PERSONAL ELECTRONIC EQUIPMENT"},
+          "onboardQuantityMeasure": {"content": "1", "unitCode": "EA"}
+        }
+      ]
+    },
+    "crewList": {
+      "crewMembers": [
+        {
+          "onboardSequenceNumeric": {"content": 1},
+          "familyName": {"content": "LEE"},
+          "givenName": {"content": "DEMO"},
+          "dateOfBirth": "1985-05-01",
+          "genderCode": {"content": "1", "listId": "UN-EDIFACT-3499"},
+          "nationalityCode": {"content": "KR", "listId": "ISO-3166-1-alpha-2"},
+          "identityDocumentNumberId": {"content": "TEST-PASSPORT-001"},
+          "identityDocumentTypeCode": {"content": "PAS", "listId": "UN-EDIFACT-1001"},
+          "rankOrRatingCode": {"content": "OICNW", "listId": "IMO-CREW-RANK"}
+        }
+      ]
+    },
+    "passengerList": {
+      "passengers": [
+        {
+          "familyName": {"content": "PARK"},
+          "givenName": {"content": "TEST"},
+          "dateOfBirth": "1990-01-01",
+          "genderCode": {"content": "2", "listId": "UN-EDIFACT-3499"},
+          "nationalityCode": {"content": "KR", "listId": "ISO-3166-1-alpha-2"},
+          "identityDocumentNumberId": {"content": "TEST-PASSPORT-002"},
+          "identityDocumentTypeCode": {"content": "PAS", "listId": "UN-EDIFACT-1001"},
+          "portOfEmbarkationCode": {"content": "JPTYO", "listId": "UN-LOCODE"},
+          "portOfDisembarkationCode": {"content": "KRPUS", "listId": "UN-LOCODE"},
+          "inTransitIndicator": false
+        }
+      ]
+    },
+    "dangerousGoodsManifest": {
+      "dangerousGoods": [
+        {
+          "transportEquipmentId": {"content": "KLTU7654321", "schemeId": "ISO-6346"},
+          "undgNumberCode": {"content": "1203", "listId": "UNDG"},
+          "properShippingName": {"content": "GASOLINE"},
+          "hazardClassCode": {"content": "3", "listId": "IMO-IMDG-CLASS"},
+          "packingGroupCode": {"content": "II", "listId": "IMO-IMDG-PACKING-GROUP"},
+          "packageQuantity": {"content": 10},
+          "packageTypeCode": {"content": "DR", "listId": "UN-EDIFACT-7065"},
+          "massMeasure": {"content": "1800.000", "unitCode": "KGM"},
+          "stowagePositionOnboard": {"content": "BAY 12 DECK"}
+        }
+      ]
+    },
+    "securityReport": {
+      "imoCompanyNumberId": {"content": "IMO-COMPANY-001"},
+      "companyName": {"content": "RD24001 DEMO SHIPPING"},
+      "currentSecurityLevelCode": {"content": "1", "listId": "IMO-ISPS-SECURITY-LEVEL"},
+      "validIsscIndicator": true,
+      "securityPlanApprovedIndicator": true,
+      "dangerousGoodsCarriedIndicator": true,
+      "otherSecurityMatters": {"content": "NONE"}
+    },
+    "advanceNotificationWasteDelivery": {
+      "allWasteDeliveryIndicator": false,
+      "lastWasteDeliveryPortCode": {"content": "JPTYO", "listId": "UN-LOCODE"},
+      "lastWasteDeliveryDate": "2026-11-28",
+      "wasteItems": [
+        {
+          "wasteTypeCode": {"content": "OIL", "listId": "IMO-WASTE-TYPE"},
+          "description": {"content": "OILY BILGE WATER"},
+          "amountToBeDeliveredMeasure": {"content": "2.500", "unitCode": "MTQ"},
+          "amountRetainedMeasure": {"content": "1.000", "unitCode": "MTQ"},
+          "maximumStorageCapacityMeasure": {"content": "10.000", "unitCode": "MTQ"}
+        }
+      ]
+    },
+    "maritimeDeclarationOfHealth": {
+      "validSanitationCertificateIndicator": true,
+      "visitedAffectedAreaIndicator": false,
+      "personDiedIndicator": false,
+      "diseaseOnboardIndicator": false,
+      "illPersonsGreaterThanExpectedIndicator": false,
+      "illPersonsNowIndicator": false,
+      "medicalPractitionerConsultedIndicator": false,
+      "infectionConditionOnboardIndicator": false,
+      "sanitaryMeasureAppliedIndicator": false,
+      "stowawayFoundIndicator": false,
+      "sickAnimalIndicator": false,
+      "illPersonQuantity": {"content": 0}
+    }
+  }
+}
